@@ -8,6 +8,8 @@ The dashboard provides a comprehensive overview of financial performance across 
 
 ## Dashboard Preview
 
+## Dashboard Preview
+
 ![Financial Performance Dashboard](./Dashboard_Preview.png)
 
 ## Project Objectives
